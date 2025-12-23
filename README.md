@@ -500,7 +500,7 @@ graph LR
 
 ---
 
-## 🗺 Roadmap
+<!--## 🗺 Roadmap
 
 ```mermaid
 gantt
@@ -521,7 +521,7 @@ gantt
     Mobile App            :2025-01, 2025-04
     Gamification          :2025-02, 2025-05
     Public API            :2025-03, 2025-06
-```
+```-->
 
 ### v1.0 - MVP 
 - [x] Core domain (Questions, Banks, Sessions)
