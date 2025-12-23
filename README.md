@@ -1,12 +1,8 @@
-# 🧠 Okarin
+# Okarin
 
 **Plateforme d'apprentissage intelligente avec correction par IA**
 
 Okarin transforme l'apprentissage en remplaçant les QCM traditionnels par des réponses libres corrigées par intelligence artificielle. Fini le hasard — place à la vraie compréhension.
-
-[![Go Version](https://img.shields.io/badge/Go-1.22+-00ADD8?style=flat&logo=go)](https://golang.org)
-[![Architecture](https://img.shields.io/badge/Architecture-Hexagonal-blueviolet)](https://alistair.cockburn.us/hexagonal-architecture/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
 
